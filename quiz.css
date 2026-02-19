@@ -1,0 +1,79 @@
+body {
+    display: flex;
+    background: radial-gradient(circle, #1a237e, #000);
+    /* background-image: url(/cm.jpg); */
+    color: white;
+    justify-content: center;
+    background-size: cover;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    background: #0d1b5e;
+    width: 600px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 25px rgb(74, 194, 242);
+}
+
+h1 {
+    color: gold;
+    margin-bottom: 25px;
+}
+
+.question-box {
+    background: #1f2fa0;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    text-align: left;
+}
+
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #14227a;
+    padding: 12px 20px;
+    border-radius: 30px;
+    margin: 10px 0;
+    border: 2px solid rgb(95, 190, 227);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover {
+    background: #1f2fa0;
+}
+
+.option input[type="radio"] {
+    accent-color: rgb(80, 180, 219);
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: rgb(85, 184, 223);
+    color: rgb(30, 29, 29);
+    border: none;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: orange;
+    color: white;
+}
+
+
